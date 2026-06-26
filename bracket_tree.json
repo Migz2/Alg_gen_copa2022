@@ -1,0 +1,102 @@
+{
+  "round_of_16": [
+    [
+      "NETHERLANDS",
+      "UNITED STATES"
+    ],
+    [
+      "ARGENTINA",
+      "AUSTRALIA"
+    ],
+    [
+      "FRANCE",
+      "POLAND"
+    ],
+    [
+      "ENGLAND",
+      "SENEGAL"
+    ],
+    [
+      "JAPAN",
+      "CROATIA"
+    ],
+    [
+      "BRAZIL",
+      "KOREA REPUBLIC"
+    ],
+    [
+      "MOROCCO",
+      "SPAIN"
+    ],
+    [
+      "PORTUGAL",
+      "SWITZERLAND"
+    ]
+  ],
+  "quarter_final_links": [
+    [
+      4,
+      5
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "semi_final_links": [
+    [
+      1,
+      0
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "final_link": [
+    0,
+    1
+  ],
+  "penalty_winners": {
+    "CROATIA|JAPAN": "CROATIA",
+    "MOROCCO|SPAIN": "MOROCCO",
+    "BRAZIL|CROATIA": "CROATIA",
+    "ARGENTINA|NETHERLANDS": "ARGENTINA",
+    "ARGENTINA|FRANCE": "ARGENTINA"
+  },
+  "real_result": {
+    "r16_winners": [
+      "NETHERLANDS",
+      "ARGENTINA",
+      "FRANCE",
+      "ENGLAND",
+      "CROATIA",
+      "BRAZIL",
+      "MOROCCO",
+      "PORTUGAL"
+    ],
+    "qf_winners": [
+      "CROATIA",
+      "ARGENTINA",
+      "MOROCCO",
+      "FRANCE"
+    ],
+    "sf_winners": [
+      "ARGENTINA",
+      "FRANCE"
+    ],
+    "final": [
+      "ARGENTINA",
+      "FRANCE"
+    ],
+    "champion": "ARGENTINA"
+  }
+}

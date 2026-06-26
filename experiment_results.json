@@ -1,0 +1,43 @@
+{
+  "params": {
+    "N_RUNS": 30,
+    "N_GENERATIONS": 80,
+    "simple": {
+      "POP_SIZE": 100,
+      "CROSSOVER_RATE": 0.8,
+      "MUTATION_RATE": 0.05,
+      "TOURNAMENT_SIZE": 3,
+      "ELITISM": 2
+    },
+    "islands": {
+      "N_ISLANDS": 4,
+      "ISLAND_POP_SIZE": 30,
+      "MIGRATION_INTERVAL": 10,
+      "MIGRATION_SIZE": 2
+    }
+  },
+  "simple_summary": {
+    "n_runs": 30,
+    "final_fitness_mean": 993.8964464575954,
+    "final_fitness_std": 2.2737367544323206e-13,
+    "final_fitness_min": 993.8964464575956,
+    "final_fitness_max": 993.8964464575956,
+    "hit_optimum_rate": 1.0,
+    "convergence_gen_mean": 6.333333333333333,
+    "convergence_gen_std": 1.7950549357115013,
+    "time_mean_s": 0.1414494798333635,
+    "time_std_s": 0.013406738577253044
+  },
+  "islands_summary": {
+    "n_runs": 30,
+    "final_fitness_mean": 993.8964464575954,
+    "final_fitness_std": 2.2737367544323206e-13,
+    "final_fitness_min": 993.8964464575956,
+    "final_fitness_max": 993.8964464575956,
+    "hit_optimum_rate": 1.0,
+    "convergence_gen_mean": 6.0,
+    "convergence_gen_std": 1.5491933384829668,
+    "time_mean_s": 0.18629008976668804,
+    "time_std_s": 0.011659129295811218
+  }
+}
